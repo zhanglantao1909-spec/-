@@ -1,0 +1,5 @@
+# 初始化 git 仓库
+cd /workspace/projects
+git init
+git add .
+git commit -m "家具门店客流登记系统"
